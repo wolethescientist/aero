@@ -1,0 +1,273 @@
+.about-page {
+  width: 100vw;
+  overflow-x: hidden;
+  background-color: var(--surface);
+}
+
+.about-hero {
+  position: relative;
+  height: 60vh;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  background-color: #020617;
+}
+
+.about-hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.about-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(2, 6, 23, 0.95) 0%,
+    rgba(2, 6, 23, 0.75) 50%,
+    rgba(2, 6, 23, 0.3) 100%
+  );
+  z-index: 1;
+}
+
+.about-hero-content {
+  position: relative;
+  z-index: 2;
+  width: 92%;
+  max-width: 1600px;
+  margin: 60px auto 0 auto;
+  color: #ffffff;
+}
+
+.about-title {
+  font-size: clamp(3rem, 5vw, 4.5rem);
+  font-weight: 900;
+  margin-bottom: 1rem;
+  color: #ffffff;
+  letter-spacing: -1px;
+}
+
+.about-subtitle {
+  font-size: clamp(1.15rem, 1.5vw, 1.35rem);
+  color: #cbd5e1;
+  max-width: 800px;
+  line-height: 1.7;
+}
+
+/* Story Section */
+.story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: center;
+  padding: 6rem 0;
+}
+
+.story-text h2 {
+  font-size: 2.5rem;
+  color: #0f172a;
+  margin-bottom: 1.5rem;
+  font-weight: 800;
+}
+
+.story-text p {
+  font-size: 1.15rem;
+  color: #475569;
+  margin-bottom: 1.5rem;
+  line-height: 1.8;
+}
+
+.story-image-wrapper {
+  width: 100%;
+  height: 500px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.story-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Values Section - Editorial Timeline Design */
+.values-section {
+  background-color: #0f172a;
+  padding: 7rem 0;
+}
+
+.values-header {
+  text-align: center;
+  margin-bottom: 5rem;
+}
+
+.values-label {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #38bdf8;
+  margin-bottom: 1rem;
+}
+
+.values-title {
+  color: #ffffff;
+  margin-bottom: 1.25rem;
+  font-size: 2.75rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+.values-subtitle {
+  color: #94a3b8;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Timeline Layout */
+.values-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.value-item {
+  display: flex;
+  align-items: stretch;
+  gap: 2.5rem;
+  padding: 2.5rem 0;
+  position: relative;
+}
+
+.value-item + .value-item {
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Large gradient number */
+.value-number {
+  font-size: 4.5rem;
+  font-weight: 900;
+  line-height: 1;
+  background: linear-gradient(135deg, #38bdf8, #0056b3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  opacity: 0.35;
+  min-width: 90px;
+  display: flex;
+  align-items: flex-start;
+  padding-top: 0.25rem;
+  flex-shrink: 0;
+  user-select: none;
+  transition: opacity 0.4s ease;
+}
+
+.value-item:hover .value-number {
+  opacity: 0.7;
+}
+
+/* Glowing accent line */
+.value-accent {
+  width: 3px;
+  background: linear-gradient(to bottom, #38bdf8, #0056b3);
+  border-radius: 3px;
+  flex-shrink: 0;
+  opacity: 0.4;
+  transition: opacity 0.4s ease, box-shadow 0.4s ease;
+}
+
+.value-item:hover .value-accent {
+  opacity: 1;
+  box-shadow: 0 0 15px rgba(56, 189, 248, 0.4);
+}
+
+/* Content area */
+.value-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0.5rem 0;
+}
+
+.value-icon-modern {
+  width: 48px;
+  height: 48px;
+  background: rgba(56, 189, 248, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  color: #38bdf8;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+  transition: all 0.4s ease;
+}
+
+.value-item:hover .value-icon-modern {
+  background: rgba(56, 189, 248, 0.2);
+  border-color: rgba(56, 189, 248, 0.4);
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.15);
+}
+
+.value-content h3 {
+  font-size: 1.5rem;
+  color: #f1f5f9;
+  margin-bottom: 0.75rem;
+  font-weight: 800;
+  transition: color 0.3s ease;
+}
+
+.value-item:hover .value-content h3 {
+  color: #ffffff;
+}
+
+.value-content p {
+  font-size: 1.05rem;
+  color: #94a3b8;
+  line-height: 1.75;
+  transition: color 0.3s ease;
+}
+
+.value-item:hover .value-content p {
+  color: #cbd5e1;
+}
+
+@media (max-width: 768px) {
+  .value-item {
+    gap: 1.5rem;
+  }
+  .value-number {
+    font-size: 3rem;
+    min-width: 60px;
+  }
+  .values-title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 992px) {
+  .story-grid {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+}

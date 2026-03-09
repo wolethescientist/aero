@@ -1,0 +1,183 @@
+.service-detail-hero {
+  position: relative;
+  height: 60vh;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  background-color: #020617;
+}
+
+.service-hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.service-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.service-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(2, 6, 23, 0.95) 0%,
+    rgba(2, 6, 23, 0.75) 50%,
+    rgba(2, 6, 23, 0.3) 100%
+  );
+  z-index: 1;
+}
+
+.service-hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: left;
+  color: #ffffff;
+  width: 92%;
+  max-width: 1600px;
+  margin: 60px auto 0 auto;
+}
+
+.service-hero-title {
+  font-size: clamp(3rem, 5vw, 4.5rem);
+  font-weight: 900;
+  margin-bottom: 1rem;
+  color: #ffffff;
+  letter-spacing: -1px;
+}
+
+.service-hero-subtitle {
+  font-size: clamp(1.15rem, 1.5vw, 1.35rem);
+  color: #cbd5e1;
+  max-width: 800px;
+  line-height: 1.7;
+}
+
+/* Specific Subservices Container */
+.subservices-container {
+  width: 92%;
+  max-width: 1600px;
+  margin: 6rem auto;
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 5rem; /* Increased spacing */
+}
+
+/* Updated Clean Split Layout */
+.subservice-card {
+  padding: 4rem 0;
+  display: grid;
+  grid-template-columns: 5fr 6fr;
+  gap: 6rem;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+}
+
+.subservice-card:last-child {
+  border-bottom: none;
+}
+
+.subservice-card.reverse {
+  grid-template-columns: 6fr 5fr;
+}
+
+.subservice-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.subservice-icon {
+  width: 56px;
+  height: 56px;
+  background: #e0f2fe;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.subservice-title {
+  font-size: 2rem;
+  color: #0f172a;
+  margin-bottom: 1.25rem;
+  font-weight: 800;
+}
+
+.subservice-desc {
+  font-size: 1.15rem;
+  color: #475569;
+  line-height: 1.8;
+}
+
+.subservice-list {
+  margin-top: 2rem;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.subservice-list li {
+  position: relative;
+  padding-left: 2rem;
+  color: #334155;
+  font-weight: 500;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.subservice-list li::before {
+  content: "→";
+  color: #0056b3;
+  position: absolute;
+  left: 0;
+  font-size: 1.2rem;
+  top: 0;
+  font-weight: 800;
+}
+
+.subservice-image-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4/3;
+  height: auto;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px -10px rgba(0,0,0,0.15);
+}
+
+.subservice-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 992px) {
+  .subservice-card,
+  .subservice-card.reverse {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .subservice-card.reverse .subservice-image-wrapper {
+    order: 1;
+  }
+
+  .subservice-card.reverse .subservice-info {
+    order: -1;
+  }
+}
